@@ -1,5 +1,9 @@
 # Variants considered (rubric: hook / specific / relatable / short)
 
+Coordinator re-screened the ten worker variants and kept the original
+winner: it is the most sendable of the set - a real apology first, then
+one concrete image anyone recognises, with the joke on the sender.
+
 1. "Sorry I'm late — my keys were hiding in the coat I was already wearing, and I searched everywhere else first." — CHOSEN — wit, believability and voice in one beat; everyone has done this. (109 chars)
 2. "I left early, then remembered my phone, my wallet, and finally my dignity, in that order." — Strong escalating list; slightly performed. (89 chars)
 3. "Sorry I'm late — my cat sat on my shoes, then judged me for moving her, so we negotiated." — Charming; cat-excuse is a crowded lane. (89 chars)
